@@ -23,7 +23,7 @@ Dependencies:
 
 - The `vcoq86` branch of SquiggleEq https://github.com/aa755/SquiggleEq
 
-- The `coq86` branch of ReduceAway https://github.com/aa755/ReduceAwayVar
+- The `coq86` branch of ReduceAway https://github.com/aa755/ReduceAway
 
 For each of the above, it should suffice to `git clone ...; git checkout [branch]; cd ...; make; sudo make install`.
 
